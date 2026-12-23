@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#090d16"/>
+  <circle cx="960" cy="140" r="280" fill="#10b981" fill-opacity="0.16"/>
+  <circle cx="220" cy="520" r="220" fill="#22d3ee" fill-opacity="0.1"/>
+  <rect x="88" y="88" width="68" height="68" rx="34" fill="#10b981"/>
+  <text x="122" y="136" text-anchor="middle" fill="#052e16" font-family="system-ui, sans-serif" font-size="38" font-weight="900">V</text>
+  <text x="178" y="134" fill="#f1f5f9" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="700">VPN推荐 · vpntui.top</text>
+  <text x="88" y="300" fill="#f1f5f9" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="62" font-weight="800">机场VPN推荐荐与节点指南</text>
+  <text x="88" y="370" fill="#94a3b8" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="30">Bento 模块化布局 · 方案对比 · 排行测评 · 教程</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#311042"/><stop offset="60%" stop-color="#7c2d12"/><stop offset="100%" stop-color="#c2410c"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="620" cy="230" r="120" fill="#fb923c" fill-opacity="0.85"/>
+  <rect x="0" y="310" width="800" height="140" fill="#1c0d26" fill-opacity="0.72"/>
+  <text x="64" y="102" fill="#fed7aa" font-family="ui-monospace, Menlo, monospace" font-size="20" font-weight="800">#02 · TWILIGHT</text>
+  <text x="64" y="218" fill="#fff7ed" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="64" font-weight="900">暮光网络</text>
+  <text x="64" y="280" fill="#ffedd5" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="26" font-weight="600">专线节点 · VLESS · 120GB / 月</text>
+  <text x="64" y="388" fill="#fdba74" font-family="ui-monospace, Menlo, monospace" font-size="36" font-weight="900">¥20 /月起</text>
+</svg>

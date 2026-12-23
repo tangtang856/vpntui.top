@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4c0519"/><stop offset="100%" stop-color="#9f1239"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="575" cy="225" r="95" fill="none" stroke="#fda4af" stroke-width="14" stroke-opacity="0.65"/>
+  <circle cx="660" cy="225" r="95" fill="none" stroke="#fecdd3" stroke-width="14" stroke-opacity="0.4"/>
+  <text x="64" y="102" fill="#fecdd3" font-family="ui-monospace, Menlo, monospace" font-size="20" font-weight="800">#09 · KUAJIE</text>
+  <text x="64" y="220" fill="#fff1f2" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="70" font-weight="900">跨界</text>
+  <text x="64" y="284" fill="#ffe4e6" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="26" font-weight="600">全专线架构 · 120GB / 月</text>
+  <text x="64" y="362" fill="#fda4af" font-family="ui-monospace, Menlo, monospace" font-size="38" font-weight="900">¥20 /月起</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#0d1526"/>
+  <rect x="36" y="36" width="568" height="288" rx="16" fill="#111827" stroke="#1f2b42" stroke-width="2"/>
+  <rect x="68" y="80" width="108" height="26" rx="13" fill="#34d399" fill-opacity="0.16" stroke="#34d399"/>
+  <text x="122" y="98" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700">使用教程</text>
+  <text x="68" y="164" fill="#f1f5f9" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800">多平台客户端配置指南</text>
+  <text x="68" y="208" fill="#8b9bb4" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17">导入订阅 · 规则模式 · 常见排障步骤</text>
+  <rect x="68" y="248" width="96" height="28" rx="14" fill="#161f33" stroke="#2d3d5c"/>
+  <rect x="176" y="248" width="96" height="28" rx="14" fill="#161f33" stroke="#2d3d5c"/>
+  <rect x="284" y="248" width="96" height="28" rx="14" fill="#10b981" fill-opacity="0.2" stroke="#34d399"/>
+</svg>

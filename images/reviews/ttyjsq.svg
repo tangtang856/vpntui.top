@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7c2d12"/><stop offset="100%" stop-color="#ea580c"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="635" cy="210" r="118" fill="#fef08a" fill-opacity="0.18" stroke="#fde047" stroke-width="5"/>
+  <text x="635" y="205" text-anchor="middle" fill="#fef08a" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="66" font-weight="900">6折</text>
+  <text x="635" y="254" text-anchor="middle" fill="#ffedd5" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700">新购/续费永久</text>
+  <text x="64" y="102" fill="#fed7aa" font-family="ui-monospace, Menlo, monospace" font-size="20" font-weight="800">#16 · TTYJSQ</text>
+  <text x="64" y="216" fill="#ffffff" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="56" font-weight="900">跳跳鱼加速器</text>
+  <text x="64" y="278" fill="#ffedd5" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600">不限流量上限 · 每日签到 30 分钟</text>
+  <rect x="64" y="330" width="245" height="46" rx="23" fill="#fde047"/>
+  <text x="186" y="361" text-anchor="middle" fill="#7c2d12" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="900">邀请双方各得 1 天 VIP</text>
+</svg>

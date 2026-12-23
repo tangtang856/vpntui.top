@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#0b1622"/>
+  <circle cx="740" cy="140" r="160" fill="#34d399" fill-opacity="0.16"/>
+  <circle cx="700" cy="190" r="76" fill="none" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="2"/>
+  <circle cx="700" cy="190" r="42" fill="none" stroke="#34d399" stroke-opacity="0.28" stroke-width="2"/>
+  <rect x="28" y="28" width="744" height="394" rx="20" fill="#111827" fill-opacity="0.82" stroke="#24324c" stroke-width="2"/>
+  <rect x="64" y="76" width="180" height="34" rx="17" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.8"/>
+  <text x="154" y="99" text-anchor="middle" fill="#38bdf8" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="700">选型指南</text>
+  <text x="736" y="99" text-anchor="end" fill="#64748b" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700">BLOG · #040</text>
+  <text x="64" y="196" fill="#f8fafc" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="36" font-weight="800">买机场前必须看清的在线设备数与共享</text>
+  <text x="64" y="244" fill="#f8fafc" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="36" font-weight="800">账号规则</text>
+  <text x="64" y="296" fill="#94a3b8" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="19">选型思路 · 避坑清单 · 实用维护指南</text>
+  <rect x="64" y="366" width="170" height="8" rx="4" fill="#38bdf8"/>
+  <rect x="246" y="366" width="120" height="8" rx="4" fill="#34d399" fill-opacity="0.45"/>
+  <rect x="378" y="366" width="90" height="8" rx="4" fill="#1f2b42"/>
+  <text x="736" y="375" text-anchor="end" fill="#94a3b8" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="600">VPN推荐 · vpntui.top</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#0d1526"/>
+  <circle cx="520" cy="260" r="140" fill="#f59e0b" fill-opacity="0.1"/>
+  <rect x="36" y="36" width="568" height="288" rx="16" fill="#111827" stroke="#1f2b42" stroke-width="2"/>
+  <rect x="68" y="80" width="108" height="26" rx="13" fill="#f59e0b" fill-opacity="0.15" stroke="#fbbf24"/>
+  <text x="122" y="98" text-anchor="middle" fill="#fbbf24" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700">博客文章</text>
+  <text x="68" y="164" fill="#f1f5f9" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800">选型思路与维护经验</text>
+  <text x="68" y="208" fill="#8b9bb4" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17">理性对比 · 避坑清单 · 长期更新记录</text>
+  <rect x="68" y="252" width="210" height="8" rx="4" fill="#fbbf24"/>
+</svg>

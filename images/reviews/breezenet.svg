@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#064e3b"/><stop offset="100%" stop-color="#0f766e"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <path d="M-20 140 Q180 40 360 150 T780 110" fill="none" stroke="#6ee7b7" stroke-width="5" stroke-opacity="0.45"/>
+  <path d="M-20 210 Q210 100 420 220 T820 180" fill="none" stroke="#a7f3d0" stroke-width="3" stroke-opacity="0.35"/>
+  <path d="M-20 300 Q200 220 420 320 T820 270" fill="none" stroke="#2dd4bf" stroke-width="7" stroke-opacity="0.25"/>
+  <text x="64" y="102" fill="#a7f3d0" font-family="ui-monospace, Menlo, monospace" font-size="20" font-weight="800">#01 · BREEZENET</text>
+  <text x="64" y="210" fill="#ffffff" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="62" font-weight="900">微风网络</text>
+  <text x="64" y="276" fill="#d1fae5" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="26" font-weight="600">¥8 /月起 · 200GB · IEPL/IPLC 专线</text>
+  <rect x="64" y="328" width="210" height="48" rx="24" fill="#10b981"/>
+  <text x="169" y="360" text-anchor="middle" fill="#052e16" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="800">单GB约 ¥0.04</text>
+</svg>

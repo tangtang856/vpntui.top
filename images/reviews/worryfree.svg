@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#065f46"/><stop offset="100%" stop-color="#14532d"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="620" cy="225" r="125" fill="none" stroke="#86efac" stroke-width="18" stroke-opacity="0.22"/>
+  <path d="M565 225 L605 265 L680 182" fill="none" stroke="#86efac" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="64" y="102" fill="#bbf7d0" font-family="ui-monospace, Menlo, monospace" font-size="20" font-weight="800">#05 · WORRYFREE</text>
+  <text x="64" y="220" fill="#ffffff" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="70" font-weight="900">无忧</text>
+  <text x="64" y="284" fill="#dcfce7" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="26" font-weight="600">IPLC 专线 · ¥19 /月起</text>
+  <rect x="64" y="330" width="180" height="44" rx="22" fill="#4ade80"/>
+  <text x="154" y="360" text-anchor="middle" fill="#052e16" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="800">100GB / 月</text>
+</svg>

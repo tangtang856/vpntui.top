@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#0d1526"/>
+  <circle cx="520" cy="90" r="140" fill="#10b981" fill-opacity="0.18"/>
+  <rect x="36" y="36" width="568" height="288" rx="16" fill="#111827" stroke="#1f2b42" stroke-width="2"/>
+  <rect x="68" y="80" width="108" height="26" rx="13" fill="#10b981" fill-opacity="0.18" stroke="#34d399"/>
+  <text x="122" y="98" text-anchor="middle" fill="#34d399" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700">机场测评</text>
+  <text x="68" y="164" fill="#f1f5f9" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800">节点速度与稳定性记录</text>
+  <text x="68" y="208" fill="#8b9bb4" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="17">晚高峰延迟 · 协议兼容 · 套餐性价比</text>
+  <rect x="68" y="252" width="180" height="8" rx="4" fill="#10b981"/>
+  <rect x="258" y="252" width="160" height="8" rx="4" fill="#1f2b42"/>
+</svg>

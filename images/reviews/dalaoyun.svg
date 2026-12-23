@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#18181b"/><stop offset="100%" stop-color="#422006"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <path d="M620 70 L720 112 V225 C720 295 675 340 620 365 C565 340 520 295 520 225 V112 Z" fill="#f59e0b" fill-opacity="0.16" stroke="#fbbf24" stroke-width="4"/>
+  <path d="M620 135 L665 155 V215 C665 255 645 280 620 294 C595 280 575 255 575 215 V155 Z" fill="#fbbf24" fill-opacity="0.28"/>
+  <text x="64" y="102" fill="#fcd34d" font-family="ui-monospace, Menlo, monospace" font-size="20" font-weight="800">#04 · DALAOYUN</text>
+  <text x="64" y="216" fill="#fef3c7" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="68" font-weight="900">大佬云</text>
+  <text x="64" y="280" fill="#fde68a" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="26" font-weight="600">骨干中转 / 专线 · 180GB/月</text>
+  <text x="64" y="362" fill="#fbbf24" font-family="ui-monospace, Menlo, monospace" font-size="40" font-weight="900">¥18 起 · ¥0.10/GB</text>
+</svg>
